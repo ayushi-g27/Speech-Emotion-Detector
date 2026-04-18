@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+librosa
+scikit-learn
+soundfile
+transformers
+torch
+datasets
+huggingface_hub
+gradio==4.29.0

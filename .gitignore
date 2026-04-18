@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.venv/
+venv/
+env/
+.gradio/
+data/raw/RAVDESS/
+data/processed/*.csv
+models/*.joblib
+outputs/*.json

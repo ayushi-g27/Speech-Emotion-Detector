@@ -68,6 +68,19 @@ This project uses the **RAVDESS** dataset (Ryerson Audio-Visual Database of Emot
 
 Because RAVDESS is acted and relatively clean, it is useful for controlled experiments but does not fully reflect spontaneous real-world emotional speech.
 
+## Data source and citation
+
+This project uses the RAVDESS dataset. If you reference or build on this work, the dataset should also be cited separately from the code in this repository.
+
+Citation:
+
+Livingstone, S. R., & Russo, F. A. (2018). *The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS): A dynamic, multimodal set of facial and vocal expressions in North American English*. PLOS ONE, 13(5), e0196391.
+
+Dataset links:
+
+- [RAVDESS paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0196391)
+- [RAVDESS on Zenodo](https://zenodo.org/record/1188976)
+
 ## System design and build process
 
 The project was built in a staged research-style workflow rather than jumping directly to a final app.

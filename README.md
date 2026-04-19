@@ -1,5 +1,8 @@
 # Speech Emotion Detection for Symbolic Systems
 
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 An end-to-end speech emotion recognition project built with Python, MFCC-based acoustic features, classical machine learning, and an interactive Gradio demo. This project was developed as a Symbolic Systems-style portfolio piece at the intersection of artificial intelligence, cognitive science, and human-centered healthcare technology.
 
 ## Abstract
@@ -230,7 +233,7 @@ This project is a strong Symbolic Systems portfolio piece because it demonstrate
 Clone the repository and install dependencies:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ayushi-g27/Speech-Emotion-Detector.git
 cd "Emotion Detection from Speech"
 python3 -m pip install -r requirements.txt
 ```
